@@ -1,0 +1,112 @@
+@import url('https://fonts.googleapis.com/css2?family=Poppins:ital,wght@0,100;0,200;0,300;0,400;0,500;0,600;0,700;0,800;0,900;1,100;1,200;1,300;1,400;1,500;1,600;1,700;1,800;1,900&display=swap');
+
+body {
+  font-family: "Poppins", sans-serif;
+  font-weight: 100;
+  font-style: normal;
+}
+
+.main-img {
+  width: 100%;
+  height: 100%;
+  display: inline-block;
+  animation: spin 5s reverse 1;
+}
+
+@keyframes spin {
+  0% {
+    transform: rotateY(0deg);
+  }
+
+  100% {
+    transform: rotateY(180deg);
+  }
+}
+
+.heading-featured-in {
+  font-size: 1.4rem;
+  text-transform: uppercase;
+  letter-spacing: 0.75px;
+  font-weight: 500;
+  text-align: center;
+  margin-bottom: 2.4rem;
+  color: #888;
+}
+
+.logos {
+  display: flex;
+  justify-content: space-around;
+}
+
+.bussiness {
+  width: 10vw;
+  height: 5vh;
+}
+
+.forbes {
+  width: 15vw;
+  height: 5vh;
+}
+
+.usa {
+  width: 15vw;
+  height: 5vh;
+}
+
+.new-york {
+  width: 15vw;
+  height: 5vh;
+}
+
+.tech {
+  width: 15vw;
+  height: 5vh;
+}
+
+.hr1 {
+  width: 5vw;
+  color: black;
+}
+
+.sm-img {
+  height: 60vh;
+}
+
+.sm-img1 {
+  height: 40vh;
+}
+
+.cable-img {
+  margin-top: 6rem;
+}
+
+.join-img {
+  width: 35vw;
+}
+
+.info {
+  max-width: 400px;
+  padding: 20px;
+  font-family: Arial, sans-serif;
+  border: 1px solid #ddd;
+  border-radius: 8px;
+  box-shadow: 0 0 10px #eee;
+}
+
+.info-input {
+  width: 100%;
+  padding: 8px;
+  margin-bottom: 15px;
+  border: 1px solid #ccc;
+  border-radius: 4px;
+}
+
+.info-textarea {
+  width: 100%;
+  padding: 8px;
+  border: 1px solid #ccc;
+  border-radius: 4px;
+}
+.hero-btn-2{
+  margin-left: 16rem;
+}
