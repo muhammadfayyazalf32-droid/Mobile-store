@@ -68,24 +68,16 @@ body {
   color: black;
 }
 
-.sm-img {
-  height: 60vh;
-}
-
-.sm-img1 {
-  height: 40vh;
-}
-
 .cable-img {
   margin-top: 6rem;
 }
-
 .join-img {
-  width: 35vw;
+  width: 100%;
+  height: 90%;
 }
 
 .info {
-  max-width: 400px;
+  max-width: 800px;
   padding: 20px;
   font-family: Arial, sans-serif;
   border: 1px solid #ddd;
@@ -109,4 +101,39 @@ body {
 }
 .hero-btn-2{
   margin-left: 16rem;
+}
+@media(max-width:1204px){
+  .hero-btn-2{
+    margin-left: 13rem;
+  }
+}
+@media (max-width:1006px) {
+  .hero-btn-2{
+    margin-left: 7rem;
+  }  
+}
+@media (max-width:596px) {
+  .new-york{
+    width: 20vw;
+
+  }
+}
+@media(max-width:446px){
+  .logos{
+    flex-direction: column;
+    gap: 15px;
+    align-items: center;
+  }
+  .bussiness{
+    width: 20vw;
+  }
+  .new-york{
+    width: 35vw;
+  }
+  .forbes{
+    width: 20vw;
+  }
+  .usa{
+    width: 25vw;
+  }
 }
